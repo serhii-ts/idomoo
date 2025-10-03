@@ -1,0 +1,53 @@
+[
+  {
+    "type": "text",
+    "id": "searchQuery",
+    "caption": "",
+    "value": "",
+    "multiline": true,
+    "label": "Describe what you want to create.",
+    "clear": true
+  },
+  {
+    "type": "action",
+    "id": "generateButton",
+    "caption": "Generate",
+    "action": "dispatchConfig",
+    "size": "small",
+    "position": {
+      "x": 130,
+      "y": -55
+    }
+  },
+  {
+    "type": "settings",
+    "id": "settings",
+    "displayType": "appName",
+    "initialState": "always",
+    "save": "custom",
+    "reopen": "goBack",
+    "partialLoader": "<svg width=\"270\" height=\"270\" viewBox=\"0 0 270 270\" xmlns=\"http://www.w3.org/2000/svg\"><style>@keyframes pulse { 50% { opacity: 0.5; } } .pulse { animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; fill: rgb(224, 224, 224); }</style><rect class=\"pulse\" x=\"0\" y=\"0\" width=\"132\" height=\"132\" rx=\"12.3\"/><rect class=\"pulse\" x=\"138\" y=\"0\" width=\"132\" height=\"132\" rx=\"12.3\"/><rect class=\"pulse\" x=\"0\" y=\"138\" width=\"132\" height=\"132\" rx=\"12.3\"/><rect class=\"pulse\" x=\"138\" y=\"138\" width=\"132\" height=\"132\" rx=\"12.3\"/></svg>",
+    "supportPartial": [
+      {
+        "type": "text",
+        "id": "searchQuery",
+        "caption": "",
+        "value": "",
+        "multiline": true,
+        "label": "Message",
+        "clear": true
+      },
+      {
+        "type": "action",
+        "id": "actionButtonExtensionPartial",
+        "action": "dispatchConfig",
+        "size": "small",
+        "position": {
+          "x": 130,
+          "y": -55
+        },
+        "caption": "Regenerate"
+      }
+    ]
+  }
+]
